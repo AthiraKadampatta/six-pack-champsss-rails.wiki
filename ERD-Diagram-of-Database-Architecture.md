@@ -1,1 +1,1 @@
-![ERD Diagram](https://github.com/AthiraKadampatta/six-pack-champsss-rails/blob/main/erd.pdf)
+[ERD Diagram](https://github.com/AthiraKadampatta/six-pack-champsss-rails/blob/main/erd.pdf)
